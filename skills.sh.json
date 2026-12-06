@@ -1,0 +1,28 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Client Delivery & Guardrails",
+      "description": "Turns signed scopes of work into redacted bilingual team briefs, AI context files, decision logs, and seeded trackers, backed by deterministic redaction checks and RTL PDF rendering filters.",
+      "skills": [
+        "client-project-kickoff"
+      ]
+    },
+    {
+      "title": "Graph Planning & Orchestration",
+      "description": "Compact numbered notation rendered as a Mermaid contract before execution, paired with a layered headless runner using strict first-token verifiers and safe-default routing.",
+      "skills": [
+        "graph-notation",
+        "grok-orchestrator"
+      ]
+    },
+    {
+      "title": "Model-Based Thinking",
+      "description": "Structured diagramming drills that map real engineering and product tradeoffs onto mathematical and systems forms.",
+      "skills": [
+        "chart-thinking"
+      ]
+    }
+  ]
+}

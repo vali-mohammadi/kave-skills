@@ -1,0 +1,9 @@
+{
+  "name": "kave-skills",
+  "skills": [
+    "./skills/client-project-kickoff",
+    "./skills/graph-notation",
+    "./skills/grok-orchestrator",
+    "./skills/chart-thinking"
+  ]
+}

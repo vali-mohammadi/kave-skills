@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "kave-skills"
+abstract: "Agent skills (SKILL.md files) for client delivery and engineering work: a kickoff skill with a redaction audit and right-to-left PDF tooling, a graph notation for step plans that a person approves, and a layered runner with a PASS or FAIL check per step."
+type: software
+authors:
+  - family-names: Mohammadi
+    given-names: Vali Ollah
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/vali-mohammadi/kave-skills"
+keywords:
+  - agent-skills
+  - claude-code
+  - skill-md
+  - redaction
+  - human-in-the-loop
+  - mermaid

@@ -1,0 +1,22 @@
+name: Try it on my setup
+description: You want to run a skill in your own agent or on your own documents and have a question.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste real contracts, fees or personal contact details here. Describe the shape, not the content.
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Which agent, which skill, and what the documents look like (language, format, folder layout).
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What you want to know or where you are stuck.
+    validations:
+      required: true

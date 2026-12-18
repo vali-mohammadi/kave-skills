@@ -14,7 +14,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
-https://github.com/user-attachments/assets/60607bb5-b71a-44bc-974c-d23fa3eb59ea
+https://github.com/user-attachments/assets/85878581-5e52-45f9-95c7-ecfaff7a9297
 
 ## Install
 
